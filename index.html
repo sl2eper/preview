@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Beauty Surgery Guide – Seoul | Your Trusted Guide to Korean Aesthetics</title>
+    <!-- Tailwind CSS CDN 로드 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter 폰트 설정 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* 기본 폰트 및 스타일 설정 */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fbfd; /* 매우 밝은 배경색 */
+        }
+        /* 히어로 섹션 배경 이미지 스타일 (K-Aesthetic 톤으로 변경) */
+        .hero-bg {
+            /* Placeholder image representing Seoul skyline and aesthetic excellence */
+            background-image: url('https://placehold.co/1920x850/1e3a8a/ffffff?text=K-AESTHETIC+SEOUL+MEDICAL+GUIDE'); /* 고급스러운 진한 네이비 배경 */
+            background-size: cover;
+            background-position: center;
+            min-height: 85vh; /* 높이 증가 */
+            position: relative;
+        }
+        .hero-content {
+            position: absolute;
+            top: 20%; /* 텍스트를 상단으로 조정 */
+            left: 50%;
+            transform: translateX(-50%);
+            max-width: 90%;
+            padding: 2rem;
+        }
+        @media (min-width: 1024px) {
+            .hero-content {
+                left: 20%;
+                transform: none;
+                max-width: 45%;
+                padding: 0;
+            }
+        }
+
+        /* 섹션 타이틀 강조 (이미지 스타일 기반: 선을 아래에 얇게) */
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 50px; /* 짧고 굵은 선 */
+            height: 3px;
+            background-color: #0d9488; /* Teal color */
+            border-radius: 2px;
+        }
+        .featured-box {
+            background-color: #e0f2f7; /* Very light blue background for contrast */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Header & Navigation (탐색 및 브랜드 로고) -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- 로고/브랜드명 (K Sectiary 느낌) -->
+            <div class="text-2xl font-extrabold text-gray-800 tracking-tight">
+                <span class="text-teal-600">K</span>-Beauty Guide <span class="text-gray-400 font-medium text-sm">| DL Insight</span>
+            </div>
+            
+            <!-- 데스크톱 메뉴 (전체 와이어프레임 구조 반영) -->
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#home" class="text-gray-600 hover:text-teal-600 transition duration-150">HOME</a>
+                <a href="#about" class="text-gray-600 hover:text-teal-600 transition duration-150">ABOUT K-AESTHETICS</a>
+                <a href="#procedures" class="text-gray-600 hover:text-teal-600 transition duration-150">PROCEDURE GUIDE</a>
+                <a href="#insights-featured" class="text-gray-600 hover:text-teal-600 transition duration-150">EXPERT INSIGHTS</a>
+                <a href="#gallery" class="text-gray-600 hover:text-teal-600 transition duration-150">GALLERY (B&A)</a>
+                <a href="#patient-guide" class="text-gray-600 hover:text-teal-600 transition duration-150">PATIENT GUIDE</a>
+                <a href="#blog" class="text-gray-600 hover:text-teal-600 transition duration-150">BLOG</a>
+                <a href="#contact" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition duration-150 shadow-md">CONSULTATION</a>
+            </div>
+            
+            <!-- 모바일 햄버거 메뉴 (간단 구현) -->
+            <button class="md:hidden text-gray-700 hover:text-teal-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section (투명 배경 및 가독성 개선) -->
+        <section id="home" class="hero-bg relative">
+            <div class="hero-content p-6 lg:p-0">
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4 text-white drop-shadow-lg">
+                    Explore K-Aesthetic Excellence in Seoul
+                </h1>
+                <p class="text-xl mb-6 font-light text-white drop-shadow-md">
+                    Your trusted guide to Korean rhinoplasty, jaw contouring and anti-aging surgery in Seoul.
+                </p>
+                
+                <!-- CTA 버튼 그룹 -->
+                <div class="flex flex-row space-x-4">
+                    <a href="#procedures" class="px-6 py-3 bg-orange-500 text-white text-md font-bold rounded-lg shadow-lg hover:bg-orange-600 transition duration-300 text-center">
+                        Learn more
+                    </a>
+                    <!-- 흰색 배경 버튼으로 가독성 확보 -->
+                    <a href="#contact" class="px-6 py-3 bg-white text-gray-700 text-md font-bold rounded-lg shadow-lg hover:bg-gray-100 transition duration-300 text-center">
+                        Consultation
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 3. Experd Insights & Featured B&A (이미지 분석 기반 레이아웃) -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- 3.1 Experd Insights (DL 원장님 전문성 심기 - 이미지 플레이스홀더 적용) -->
+                <div id="insights-featured" class="lg:col-span-2 bg-white p-8 rounded-xl shadow-lg border-t-4 border-teal-500">
+                    <h2 class="text-3xl font-extrabold text-gray-800 mb-6 section-title">
+                        Expert Insights
+                    </h2>
+                    <div class="flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-8 items-start">
+                        <!-- 텍스트 요약 -->
+                        <div class="md:w-1/2">
+                            <p class="text-lg text-gray-700 mb-4">
+                                This guide is curated by a board-certified plastic surgeon specialized in structural rhinoplasty, facial contouring, and anti-aging surgery in Gangnam, Seoul.
+                            </p>
+                            <p class="text-sm text-gray-600 space-y-2">
+                                <span class="block"><strong>Academic Focus:</strong> Deep dives into published papers and conference presentations on advanced techniques.</span>
+                                <span class="block"><strong>Anatomy-First:</strong> Principles of foundational anatomy for long-term stability in V-line, midface, and nose surgeries.</span>
+                            </p>
+                            <a href="#insights" class="mt-4 inline-block text-teal-600 font-semibold hover:text-teal-800 text-sm">Read Doctor's Perspective &rarr;</a>
+                        </div>
+                        <!-- 이미지/프로필 - Updated Image Placeholder for a professional, aesthetic look -->
+                        <div class="md:w-1/2 flex justify-center">
+                            <img src="https://placehold.co/400x300/e0f2f7/06b6d4?text=Professional+Aesthetic+Space" alt="Doctor providing expert insight" class="rounded-xl shadow-xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3.2 Featured Procedures Before & After -->
+                <div id="gallery-featured" class="lg:col-span-1 featured-box p-8 rounded-xl shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-extrabold text-gray-800 mb-6 section-title">
+                            Featured Results (B&A)
+                        </h2>
+                        <p class="text-lg text-gray-700 mb-6">
+                            We emphasize <strong class="text-teal-700">natural-looking outcomes</strong> achieved through precise structural techniques, adhering to patient privacy (no exposed faces).
+                        </p>
+                    </div>
+                    <div class="space-y-4">
+                         <a href="#gallery" class="w-full inline-block px-6 py-3 bg-teal-600 text-white text-center font-bold rounded-lg shadow-lg hover:bg-teal-700 transition duration-300">
+                            View All Cases
+                        </a>
+                        <a href="#contact" class="w-full inline-block px-6 py-3 bg-orange-500 text-white text-center font-bold rounded-lg shadow-lg hover:bg-orange-600 transition duration-300">
+                            Start Consultation
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Main Procedure Guides - 4 Card Row (Condensed Guides) -->
+        <section id="procedures-summary" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <h2 class="text-3xl font-extrabold text-gray-800 mb-10 text-center section-title mx-auto">
+                Explore Our Key K-Beauty Guides
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- 카드 1: Why Korea? -->
+                <div class="bg-white p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-t-4 border-teal-500">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Why Korea?</h3>
+                    <p class="text-sm text-gray-600">High volume of cases ensures surgeons have unparalleled experience in specialized procedures.</p>
+                    <a href="#why-korea" class="mt-3 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">Learn More &rarr;</a>
+                </div>
+
+                <!-- 카드 2: Expert Procedures -->
+                <div class="bg-white p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-t-4 border-teal-500">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Expert Procedures</h3>
+                    <p class="text-sm text-gray-600">Surgeons here are often sub-specialized (e.g., nose, jaw, anti-aging), focusing deeply on technique refinement.</p>
+                    <a href="#procedures" class="mt-3 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">View Guides &rarr;</a>
+                </div>
+
+                <!-- 카드 3: Before & After Logic -->
+                <div class="bg-white p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-t-4 border-teal-500">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Before & After Logic</h3>
+                    <p class="text-sm text-gray-600">Focus on natural, stable outcomes. We explain the surgical philosophy, not just show dramatic results.</p>
+                    <a href="#gallery" class="mt-3 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">View Gallery &rarr;</a>
+                </div>
+
+                <!-- 카드 4: Patient Journey -->
+                <div class="bg-white p-5 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-t-4 border-teal-500">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Patient Journey</h3>
+                    <p class="text-sm text-gray-600">Clear guidance on consultation, surgery, recovery, travel, and required documents.</p>
+                    <a href="#patient-guide" class="mt-3 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">Review Steps &rarr;</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ABOUT KOREAN AESTHETICS (Wireframe 2) -->
+        <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <h2 class="text-4xl font-extrabold text-gray-800 mb-4 text-center section-title mx-auto">
+                Understanding K-Aesthetic Culture
+            </h2>
+            <p class="text-xl text-gray-500 mb-12 text-center max-w-3xl mx-auto">
+                Explore the trends, philosophy, and history that make Seoul the global center for aesthetic excellence.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <!-- K-Beauty 트렌드 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-orange-500">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">K-Beauty Trends: Natural Harmony</h3>
+                    <p class="text-gray-600">
+                        Modern K-Beauty emphasizes balance, subtle refinement, and facial harmony, moving away from dramatic alterations towards enhancing natural identity.
+                    </p>
+                </div>
+                <!-- 한국 성형 문화 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-orange-500">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Culture of Refinement</h3>
+                    <p class="text-gray-600">
+                        A systematic approach and high public interest have driven continuous surgical innovation and high specialization among Korean surgeons.
+                    </p>
+                </div>
+                <!-- 왜 서울이 세계 중심인가 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-orange-500">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Seoul: The Global Hub</h3>
+                    <p class="text-gray-600">
+                        Concentration of technology, expertise, and a high volume of complex cases positions Seoul as the world leader in structural and revision surgery.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FULL PROCEDURE GUIDES (Wireframe 3) - Updated Image Placeholders -->
+        <section id="procedures" class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4 text-center section-title mx-auto">
+                    In-Depth Procedure Guides
+                </h2>
+                <p class="text-xl text-gray-500 mb-12 text-center">
+                    Detailed, doctor-reviewed information on the most sought-after procedures in Seoul, including the DL philosophy.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Card 1: Korean Rhinoplasty Guide -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                        <img src="https://placehold.co/600x400/94a3b8/ffffff?text=Nose+Surgery+Diagram" alt="Korean Rhinoplasty" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-teal-600 mb-2">Korean Rhinoplasty Guide</h3>
+                            <p class="text-sm text-gray-500 mb-4">Strategies for deviated nose, humped nose, and revision surgery – categorized by case.</p>
+                            <ul class="text-sm text-gray-600 space-y-1 font-semibold">
+                                <li>• Revision Rhinoplasty</li>
+                                <li>• Asian Rhinoplasty</li>
+                                <li>• Structural Technique (DL Philosophy)</li>
+                            </ul>
+                            <a href="#" class="mt-4 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">Explore Guide &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Jaw & Facial Contouring Guide -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                        <img src="https://placehold.co/600x400/4c4c4c/ffffff?text=Jaw+Contouring+X-Ray" alt="Jaw & Facial Contouring" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-teal-600 mb-2">Jaw & Facial Contouring Guide</h3>
+                            <p class="text-sm text-gray-500 mb-4">V-line, square jaw, chin surgery – Selection criteria based on facial shape.</p>
+                            <ul class="text-sm text-gray-600 space-y-1 font-semibold">
+                                <li>• V-line Surgery</li>
+                                <li>• Facial Contouring</li>
+                                <li>• Midface Lift Basics</li>
+                            </ul>
+                            <a href="#" class="mt-4 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">Explore Guide &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Anti-Aging & Mini-Lift Guide -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                        <img src="https://placehold.co/600x400/9ca3af/ffffff?text=Mini+Lift+Aging+Diagram" alt="Anti-Aging & Mini-Lift" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-teal-600 mb-2">Anti-Aging & Mini-Lift Guide</h3>
+                            <p class="text-sm text-gray-500 mb-4">Facelift, mini-lift, endoscopic midface lift – Surgery vs. non-surgical comparison.</p>
+                            <ul class="text-sm text-gray-600 space-y-1 font-semibold">
+                                <li>• Mini Facelift Techniques</li>
+                                <li>• Midface Lift</li>
+                                <li>• Eyelid Surgery (Anti-aging focus)</li>
+                            </ul>
+                            <a href="#" class="mt-4 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">Explore Guide &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Non-Surgical K-Beauty Guide -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                        <img src="https://placehold.co/600x400/fcd34d/374151?text=Skincare+Products+Closeup" alt="Non-Surgical K-Beauty" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-teal-600 mb-2">Non-Surgical K-Beauty Guide</h3>
+                            <p class="text-sm text-gray-500 mb-4">Dermatology lasers, fillers, thread lifts – When to transition to surgery.</p>
+                            <ul class="text-sm text-gray-600 space-y-1 font-semibold">
+                                <li>• Skincare & Laser Treatments</li>
+                                <li>• Fillers & Botox</li>
+                                <li>• Thread Lifting Explained</li>
+                            </ul>
+                            <a href="#" class="mt-4 inline-block text-sm font-semibold text-teal-600 hover:text-teal-800">Explore Guide &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Choose a Clinic & Surgeon (Wireframe 4.1) -->
+        <section id="how-to-choose" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <h2 class="text-4xl font-extrabold text-gray-800 mb-4 text-center section-title mx-auto">
+                How to Choose a Plastic Surgeon in Seoul
+            </h2>
+            <p class="text-xl text-gray-500 mb-12 text-center max-w-3xl mx-auto">
+                Move beyond simple reviews. Evaluate expertise based on philosophy and surgical specialization.
+            </p>
+
+            <div class="bg-white p-8 rounded-xl shadow-2xl border border-gray-100">
+                <ul class="space-y-6 text-lg text-gray-700">
+                    <li class="flex items-start">
+                        <span class="text-teal-500 text-2xl mr-3 leading-none font-extrabold">1.</span>
+                        <p>
+                            <strong>Board-Certified Specialist vs. Non-Specialist:</strong> Ensure your surgeon is board-certified and operates within their specialization (e.g., nose, jaw, anti-aging).
+                        </p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-teal-500 text-2xl mr-3 leading-none font-extrabold">2.</span>
+                        <p>
+                            <strong>Volume & Specialization Focus:</strong> High volume in a specific area (like revision rhinoplasty) indicates deep, refined expertise beyond general practice.
+                        </p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-teal-500 text-2xl mr-3 leading-none font-extrabold">3.</span>
+                        <p>
+                            <strong>Before & After Logic:</strong> Does the surgeon explain the line and underlying structure, or just show dramatic results? Focus on natural, stable outcomes.
+                        </p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-teal-500 text-2xl mr-3 leading-none font-extrabold">4.</span>
+                        <p>
+                            <strong>Communication for International Patients:</strong> Check for English-speaking staff, clear consultation processes, and dedicated follow-up procedures.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PATIENT GUIDE: Prices, Packages & Travel (Wireframe 6) -->
+        <section id="patient-guide" class="bg-blue-50 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4 text-center section-title mx-auto">
+                    K-Beauty Surgery Cost & Patient Guide
+                </h2>
+                <p class="text-xl text-gray-500 mb-12 text-center max-w-3xl mx-auto">
+                    A step-by-step guide from your decision to operate until full recovery back home.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <!-- 비용 및 타임라인 -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 border-b pb-2">Prices, Inclusions, and Timeline</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li>
+                                <strong class="text-teal-600">Price Ranges:</strong> General price ranges for procedures like rhinoplasty, jaw contouring, and anti-aging lifts (Note: Final cost is determined after consultation).
+                            </li>
+                            <li>
+                                <strong class="text-teal-600">What's Included:</strong> Information on typical package inclusions (pre-op tests, anesthesia, initial stay, post-op care).
+                            </li>
+                            <li>
+                                <strong class="text-teal-600">Timeline:</strong> Breakdown of the process: Consultation &rarr; Surgery &rarr; Suture Removal &rarr; Recovery &rarr; Return Home.
+                            </li>
+                            <li>
+                                <strong class="text-teal-600">Required Documents:</strong> Essential paperwork needed for international patients visiting Korea for medical tourism.
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- 여행 및 회복 팁 -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 border-b pb-2">Travel, Accommodation, & Recovery Tips</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li>
+                                <strong class="text-teal-600">Travel & Stay Tips:</strong> Advice on recommended accommodations near clinics and navigating Seoul's public transportation.
+                            </li>
+                            <li>
+                                <strong class="text-teal-600">Recovery Timeline:</strong> Realistic expectations for immediate swelling, major recovery, and final results for various procedures.
+                            </li>
+                            <li>
+                                <strong class="text-teal-600">Logistics:</strong> Guidance on cultural context, necessary items to bring, and local support services.
+                            </li>
+                            <li>
+                                <strong class="text-teal-600">Post-Op Care:</strong> Understanding the rigorous Korean approach to aftercare for minimized complications.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BEFORE & AFTER GALLERY (Wireframe 5) - Updated Image Placeholders -->
+        <section id="gallery" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <h2 class="text-4xl font-extrabold text-gray-800 mb-4 text-center section-title mx-auto">
+                Before & After Gallery: The Art of Natural Results
+            </h2>
+            <p class="text-xl text-gray-500 mb-12 text-center max-w-3xl mx-auto">
+                We emphasize <strong class="text-teal-700">natural-looking outcomes</strong> achieved through precise structural techniques, with strict adherence to patient privacy (no exposed faces).
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 갤러리 카드 1 - Updated Image Placeholder -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-orange-500 text-center">
+                    <img src="https://placehold.co/400x300/ef4444/ffffff?text=Natural+Rhinoplasty+Result" alt="Rhinoplasty Results" class="w-full rounded-lg mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Structural Rhinoplasty</h3>
+                    <p class="text-sm text-gray-600">Focusing on subtle height and defining the tip for long-term stability.</p>
+                </div>
+                <!-- 갤러리 카드 2 - Updated Image Placeholder -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-orange-500 text-center">
+                    <img src="https://placehold.co/400x300/f59e0b/ffffff?text=Balanced+Contouring+Result" alt="Jaw Contouring Results" class="w-full rounded-lg mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Balanced Facial Contouring</h3>
+                    <p class="text-sm text-gray-600">Achieving a softer, V-line look while preserving natural facial movement.</p>
+                </div>
+                <!-- 갤러리 카드 3 - Updated Image Placeholder -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-orange-500 text-center">
+                    <img src="https://placehold.co/400x300/10b981/ffffff?text=Subtle+Anti-Aging+Result" alt="Anti-Aging Results" class="w-full rounded-lg mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Mini Lift & Anti-Aging</h3>
+                    <p class="text-sm text-gray-600">Natural rejuvenation without an 'over-pulled' appearance.</p>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <a href="#" class="px-6 py-3 bg-orange-500 text-white font-bold rounded-lg shadow-lg hover:bg-orange-600 transition duration-300">
+                    View Full Gallery (Categories) &rarr;
+                </a>
+            </div>
+        </section>
+
+
+        <!-- SEO Blog Articles (Wireframe 7) -->
+        <section id="blog" class="bg-gray-100 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4 text-center section-title mx-auto">
+                    Latest K-Beauty Articles & Guides
+                </h2>
+                <p class="text-xl text-gray-500 mb-12 text-center">
+                    Stay informed with doctor-verified content to plan your surgery journey. (Key SEO Section for Search Inflow)
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Blog Card 1: Why Seoul Is the Global Center of Asian Rhinoplasty -->
+                    <article class="bg-white rounded-xl shadow-lg overflow-hidden border-t-2 border-teal-500">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-3 hover:text-teal-600 transition duration-150 cursor-pointer">
+                                Why Seoul Is the Global Center of Asian Rhinoplasty
+                            </h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                                Seoul has become the leading destination for Asian rhinoplasty due to its structural approach, advanced grafting techniques, and focus on long-term stability. Surgeons in Korea understand the unique anatomical characteristics of Asian patients—such as weaker cartilage support and thicker skin—allowing for more precise, natural, and durable results compared to Western techniques.
+                            </p>
+                            <a href="#" class="text-sm font-semibold text-teal-500 hover:text-teal-700">Read More &rarr;</a>
+                        </div>
+                    </article>
+                    <!-- Blog Card 2: The Rise of K-Aesthetic Philosophy -->
+                    <article class="bg-white rounded-xl shadow-lg overflow-hidden border-t-2 border-teal-500">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-3 hover:text-teal-600 transition duration-150 cursor-pointer">
+                                The Rise of K-Aesthetic Philosophy
+                            </h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                                K-Aesthetic trends emphasize natural beauty, balanced facial harmony, and subtle refinement rather than overcorrection. This philosophy, rooted in Korean beauty standards, has spread globally as patients seek results that enhance rather than change their identity.
+                            </p>
+                            <a href="#" class="text-sm font-semibold text-teal-500 hover:text-teal-700">Read More &rarr;</a>
+                        </div>
+                    </article>
+                    <!-- Blog Card 3: Why Revision Rhinoplasty Is Best Performed in Korea -->
+                    <article class="bg-white rounded-xl shadow-lg overflow-hidden border-t-2 border-teal-500">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-3 hover:text-teal-600 transition duration-150 cursor-pointer">
+                                Why Revision Rhinoplasty Is Best Performed in Korea
+                            </h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                                Korean surgeons perform thousands of revision rhinoplasty cases every year, making Seoul one of the most experienced centers for complex nose surgery. Advanced cartilage frameworks, osteotomy strategies, and dorsal reconstruction techniques contribute to high success rates.
+                            </p>
+                            <a href="#" class="text-sm font-semibold text-teal-500 hover:text-teal-700">Read More &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#blog-page" class="px-6 py-3 bg-teal-600 text-white font-bold rounded-lg shadow-lg hover:bg-teal-700 transition duration-300">
+                        View All K-Beauty Articles (20+)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consultation CTA (Wireframe 8) -->
+        <section id="contact" class="bg-teal-700 py-16">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+                <h2 class="text-4xl font-extrabold mb-4">
+                    Ready to Start Your K-Beauty Journey?
+                </h2>
+                <p class="text-xl mb-8 font-light">
+                    Contact the doctor-led team for an honest consultation and personalized guidance.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#" class="px-8 py-4 bg-orange-500 text-white text-lg font-bold rounded-xl shadow-lg hover:bg-orange-600 transition duration-300 text-center">
+                        Book a Consultation Form (Connects to DL Overseas Team)
+                    </a>
+                    <a href="https://wa.me/" target="_blank" class="px-8 py-4 bg-white text-teal-700 text-lg font-bold rounded-xl shadow-lg hover:bg-gray-100 transition duration-300 text-center flex items-center justify-center space-x-2">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.001 0C6.183 0 1.5 4.477 1.5 10c0 1.832.483 3.551 1.332 5.067L1.5 24l5.367-1.425A9.957 9.957 0 0012.001 20C17.818 20 22.5 15.523 22.5 10S17.818 0 12.001 0zM17.062 14.522c-.179.29-.623.585-1.077.585-.453 0-.742-.186-1.118-.585-.375-.398-.958-1.28-1.157-1.465-.197-.185-.34-.37-.732-.37-.394 0-.616.186-.813.37-.197.185-.758.917-.937 1.102-.178.186-.345.398-.62.585-.275.186-.59.278-1.12.093-.53-.186-2.26-1.118-3.085-2.58-.827-1.46-1.047-2.315-1.047-2.433 0-.118.084-.343.187-.461.103-.118.23-.27.34-.398.11-.128.24-.268.375-.375.135-.107.27-.187.355-.305.085-.118.043-.228-.023-.413-.065-.185-.623-1.49-.854-2.03-.23-.54-.46-.46-.62-.46-.16 0-.34-.025-.52-.025-.179 0-.46.065-.72.37-.26.305-.98 1.12-.98 2.73 0 1.61 1.01 3.16 1.44 3.75.432.59 1.99 3.05 4.83 4.148 2.84 1.096 2.84 785.1 3.23 785.5 3.195.955 6.095.84 6.745.71 1.925-.37 3.39-1.35 3.94-2.27.55-.92-.53-1.41-.85-1.55-.32-.14-.72-.228-1.37-.228-.65 0-1.157.065-1.37.185z"></path></svg>
+                        <span>WhatsApp Direct Connect</span>
+                    </a>
+                </div>
+                <p class="mt-4 text-sm font-medium">
+                    "Response within 24 hours" guaranteed by our international support team.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- 브랜드 정보 -->
+                <div>
+                    <h3 class="text-xl font-extrabold text-teal-400 mb-4">Seoul K-Beauty Guide</h3>
+                    <p class="text-gray-400 text-sm">
+                        Your Trusted K-Beauty Guide to Korean Nose & Face Surgery. Honest, doctor-led information from Seoul, South Korea.
+                    </p>
+                </div>
+                <!-- 퀵 링크 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#procedures" class="hover:text-teal-400 transition">Procedure Guides</a></li>
+                        <li><a href="#insights-featured" class="hover:text-teal-400 transition">Expert Insights</a></li>
+                        <li><a href="#gallery" class="hover:text-teal-400 transition">Before & After Gallery</a></li>
+                        <li><a href="#blog" class="hover:text-teal-400 transition">SEO Blog</a></li>
+                    </ul>
+                </div>
+                <!-- 환자 가이드 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Patient Journey</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#patient-guide" class="hover:text-teal-400 transition">Cost & Packages</a></li>
+                        <li><a href="#patient-guide" class="hover:text-teal-400 transition">Travel & Stay Tips</a></li>
+                        <li><a href="#patient-guide" class="hover:text-teal-400 transition">Recovery Timeline</a></li>
+                        <li><a href="#contact" class="hover:text-teal-400 transition">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <!-- 연락처 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact & Social</h4>
+                    <p class="text-gray-400 text-sm mb-2">Gangnam-gu, Seoul, Republic of Korea</p>
+                    <p class="text-gray-400 text-sm mb-4">Email: guide@seoulkbeauty.com</p>
+                    
+                    <div class="flex space-x-4">
+                        <!-- 소셜 미디어 아이콘 플레이스홀더 (와이어프레임 4. YouTube & Instagram 세팅 반영) -->
+                        <a href="https://www.youtube.com/@kbeautysurgeryguide" target="_blank" class="text-gray-400 hover:text-red-500 transition font-bold">YouTube</a>
+                        <a href="https://www.instagram.com/@kbeautysurgeryguide" target="_blank" class="text-gray-400 hover:text-pink-500 transition font-bold">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-500">&copy; 2025 Seoul K-Beauty Surgery Guide. All Rights Reserved. Disclaimer: This platform provides medical information and is curated by a board-certified plastic surgeon, serving as a guide for international patients.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
